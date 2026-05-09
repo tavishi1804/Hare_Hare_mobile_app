@@ -1,0 +1,129 @@
+{
+  "app": {
+    "name": "हरे हरे",
+    "welcome": "पवित्र यात्रा में आपका स्वागत है",
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया 🙏",
+    "reload": "कृपया पुनः लोड करें",
+    "retry": "पुनः प्रयास करें"
+  },
+  "app": {
+    "name": "हरे हरे"
+  },
+  "auth": {
+    "logout": "लॉगआउट"
+  },
+  "nav": {
+    "home": "होम",
+    "library": "पुस्तकालय",
+    "events": "आयोजन",
+    "profile": "प्रोफ़ाइल"
+  },
+  "streak": {
+    "title": "दैनिक स्ट्रीक",
+    "subtitle": "लगातार दिन",
+    "days": "दिन",
+    "visitDaily": "अपनी स्ट्रीक बनाए रखने के लिए रोजाना आएं!",
+    "streak": "स्ट्रीक",
+    "keepGoing": "जारी रखें!"
+  },
+  "streak": {
+    "days": "दिन"
+  },
+  "ads": {
+    "sponsored": "प्रायोजित",
+    "learnMore": "और जानें",
+    "specialPuja": "विशेष पूजा ऑफर",
+    "bookNow": "अभी बुक करें और 20% छूट पाएं",
+    "donation": "मंदिर नवीनीकरण में सहयोग करें",
+    "contributeToday": "एक पुण्य कार्य में योगदान दें",
+    "events": "आगामी त्योहार",
+    "joinCelebration": "भव्य उत्सव में शामिल हों"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "register": "पंजीकरण",
+    "phone": "फ़ोन नंबर",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "name": "पूरा नाम",
+    "otp": "OTP दर्ज करें",
+    "sendOtp": "OTP भेजें",
+    "verifyOtp": "OTP सत्यापित करें",
+    "loginSuccess": "वापसी पर स्वागत है! 🙏",
+    "registerSuccess": "पंजीकरण सफल! 🎉",
+    "logout": "लॉगआउट",
+    "logoutConfirm": "क्या आप लॉगआउट करना चाहते हैं?"
+  },
+  "nav": {
+    "home": "होम",
+    "events": "आयोजन",
+    "puja": "पूजा",
+    "donate": "दान",
+    "library": "पुस्तकालय",
+    "profile": "प्रोफ़ाइल",
+    "collections": "संग्रह",
+    "settings": "सेटिंग्स"
+  },
+  "home": {
+    "title": "पवित्र फ़ीड",
+    "dailyShloka": "दैनिक श्लोक",
+    "todaysWisdom": "आज की बुद्धि",
+    "culturalHighlights": "सांस्कृतिक विशेषताएँ"
+  },
+  "events": {
+    "title": "आगामी त्यौहार",
+    "upcomingEvents": "पवित्र कैलेंडर",
+    "noEvents": "कोई आगामी कार्यक्रम नहीं"
+  },
+  "puja": {
+    "title": "पूजा गाइड",
+    "timers": "पूजा टाइमर",
+    "guides": "चरण-दर-चरण गाइड",
+    "startPuja": "पूजा शुरू करें"
+  },
+  "donate": {
+    "title": "पवित्र कारणों का समर्थन करें",
+    "amount": "राशि",
+    "makedonation": "दान करें",
+    "thankYou": "आपकी उदारता के लिए धन्यवाद! 🙏"
+  },
+  "library": {
+    "title": "पवित्र पुस्तकालय",
+    "scriptures": "शास्त्र",
+    "resources": "संसाधन",
+    "search": "खोजें..."
+  },
+  "library": {
+    "title": "पवित्र पुस्तकालय",
+    "scriptures": "शास्त्र",
+    "resources": "संसाधन",
+    "search": "शास्त्र खोजें..."
+  },
+  "profile": {
+    "title": "मेरी प्रोफ़ाइल",
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "saveChanges": "परिवर्तन सहेजें",
+    "updated": "प्रोफ़ाइल सफलतापूर्वक अपडेट किया गया"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "language": "भाषा",
+    "theme": "थीम",
+    "fontSize": "फ़ॉन्ट आकार",
+    "motion": "एनिमेशन कम करें",
+    "account": "खाता",
+    "normal": "सामान्य",
+    "large": "बड़ा",
+    "system": "सिस्टम",
+    "light": "हल्का",
+    "sacred": "पवित्र मोड",
+    "english": "English",
+    "hindi": "हिन्दी"
+  },
+  "onboarding": {
+    "welcome": "पवित्र यात्रा में आपका स्वागत है",
+    "subtitle": "दिव्य पथ की खोज करें",
+    "continue": "जारी रखें"
+  }
+}
